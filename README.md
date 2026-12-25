@@ -21,6 +21,8 @@ This port is based on version 1.8.0, which [ArchangelWTF](https://github.com/Arc
 - Not in this port: all blur effects (scope, weapon, surroundings, menus, motion), ambient occlusion (HBAO), hit and painkiller effects, and the separate settings for lighting, fog, sky, night vision and flashlights.
 - While night vision is on, you get the game's own picture. You can change that in F12.
 
+Hazeofdream has made [a separate 5.0 port](https://github.com/Hazeofdream/AmandsGraphics/releases). I have not tried it. Use only one of the two.
+
 ## Install
 
 Close the game, then extract the zip from Releases into your SPT folder (the one with `EscapeFromTarkov.exe`). To remove it, delete the same files.
